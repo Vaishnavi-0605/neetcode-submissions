@@ -6,7 +6,7 @@ class Solution {
 
         //Solution 1 : Frequency Matrix Method.
         // TC - O(n)
-        // Sc - O(26)
+        // Sc - O(26) ie O(1)
 
         int [] count = new int[26];
 
